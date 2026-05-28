@@ -1,11 +1,16 @@
 FMCG Net Revenue Management & Excel Analytics
+
 This project analyzes a Fast-Moving Consumer Goods (FMCG) shampoo business using Microsoft Excel, with a focus on business analytics, profitability, forecasting, promotion effectiveness, and net revenue management for a simulated company named HealthMax.
+
 Project Objective
 The objective of this project is to evaluate brand and product performance in the FMCG sector using Excel-based analytical methods and business intelligence techniques. The analysis covers key KPIs such as Year-over-Year growth, Year-to-Date performance, Moving Annual Total, Market Share, Net Sales, Gross Margin, Promotion ROI, and sales forecasting.
+
 Project Scope
 The workbook uses FMCG shampoo market data across multiple years, suppliers, brands, product categories, regions, units sold, value sales, YTD sales, and MAT values. The analysis is organized across worksheets including External Data, Internal Sales Data, Market Share, Promotion Analysis, Forecasting, and Profitability Matrix.
+
 Key Analyses
 •	HealthMax growth analysis using pivot tables to assess annual sales trends for brands such as Shinez and Starbust.
+
 •	Moving Annual Total (MAT) analysis to smooth seasonality and evaluate category performance.
 •	Market share analysis to understand competitive positioning of brands such as Vitalize, Shinez, and Starbust.
 •	Net Revenue Management analysis using KPIs like Net Sales, Gross Profit per Unit, Gross Margin, and Net Sales Contribution.
